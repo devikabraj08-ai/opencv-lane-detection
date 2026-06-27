@@ -77,7 +77,7 @@ opencv-lane-detection/
 
 ### Curved Road Detection
 
-![Straight Road Detection](output/straight_road_detection.png)
+![Straight Road Detection](output/curved_road_detection.png)
 
 ---
 
