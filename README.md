@@ -79,6 +79,12 @@ opencv-lane-detection/
 
 ![Straight Road Detection](output/curved_road_detection.png)
 
+## 🎥 Demo Video
+
+[▶️ Watch the Full Demo Video](## 🎥 Demo Video
+
+[▶️ Watch the Full Demo Video](https://drive.google.com/file/d/17kYObSCpx3y-JWNyFMR_O0cocjt8VHKE/view?usp=sharing))
+
 ---
 
 ## ▶️ Installation
